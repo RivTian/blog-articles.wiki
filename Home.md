@@ -2,7 +2,7 @@
 
 Python 是一种目前已在世界上广泛使用的解释型面向对象语言，非常适合用来测试算法片段和原型，也可以用来刷一些 OJ。
 
-> 若您对 Python 不熟悉，可看[快速入门教程]()。
+> 若您对 Python 不熟悉，可看[快速入门教程](https://github.com/RivTian/blog-articles/wiki/Python-30%E5%88%86%E9%92%9F%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97)。
 
 ### 为什么要学习 Python
 
